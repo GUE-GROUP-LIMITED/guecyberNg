@@ -196,8 +196,8 @@ img {
 .logo:hover { opacity: 0.78; }
 
 .logo-mark {
-    width: 38px;
-    height: 38px;
+    width: 52px;
+    height: 52px;
     object-fit: contain;
     transition: transform 200ms var(--ease-spring);
 }
