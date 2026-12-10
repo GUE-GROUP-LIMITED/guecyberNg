@@ -6,9 +6,10 @@ This project now uses React + Vite instead of a static HTML page.
 ## Pages (React Router)
 
 - / (Home)
-- /services
-- /cbt
-- /training
+- /cyber-cafe
+- /cybersecurity
+- /services (redirects to /cyber-cafe)
+- /training (redirects to /cybersecurity)
 - /contact
 - /thank-you
 - /privacy
@@ -27,7 +28,7 @@ Optional: set a production site URL for canonical and social tags.
 
 1. Create a `.env` file in the project root.
 2. Add:
-   VITE_SITE_URL=https://www.guecyber.ng
+   VITE_SITE_URL=https://cyber.guegroup.com
 
 Configure contact form email delivery with Web3Forms.
 
@@ -99,13 +100,13 @@ CI runs API smoke tests, production build, SEO regression checks, and route chec
 
 - Migrate to Next.js for SEO-heavy pages.
 - Add CMS integration for editable website content.
-- Add online CBT registration flows.
 - Add a WhatsApp chat integration.
 
 ## Project structure
 
 - src/components (shared UI blocks)
 - src/pages (route-level pages)
+- src/subsidiaries (isolated subsidiary-specific pages and assets)
 - src/data/siteContent.js (shared content data)
 - public/social-preview.svg (social share image)
 - public/sitemap.xml and public/robots.txt (SEO crawl config)

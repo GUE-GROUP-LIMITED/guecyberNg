@@ -9,7 +9,7 @@ const sitemapPath = path.join(distDir, "sitemap.xml");
 const host = "127.0.0.1";
 const port = 4173;
 const baseUrl = `http://${host}:${port}`;
-const npmCmd = process.platform === "win32" ? "npm.cmd" : "npm";
+const viteCli = path.join(rootDir, "node_modules", "vite", "bin", "vite.js");
 
 function readSitemapRoutes() {
     const sitemap = fs.readFileSync(sitemapPath, "utf8");
@@ -127,7 +127,7 @@ async function run() {
     const routes = readSitemapRoutes();
     assert.equal(routes.length > 0, true, "No routes found in sitemap.xml.");
 
-    const preview = spawn(npmCmd, ["run", "preview", "--", "--host", host, "--port", String(port)], {
+    const preview = spawn(process.execPath, [viteCli, "preview", "--host", host, "--port", String(port)], {
         cwd: rootDir,
         stdio: "pipe"
     });

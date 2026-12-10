@@ -23,7 +23,7 @@ function DataRequestPage() {
 
                 <h3>How to Submit</h3>
                 <p>
-                    Send an email to <a href="mailto:info@guecyber.ng">info@guecyber.ng</a>
+                    Send an email to <a href="mailto:cyber@guegroup.com">cyber@guegroup.com</a>
                     {" "}with subject line "Data Subject Request" and include:
                 </p>
                 <p>1. Your full name and contact email.</p>

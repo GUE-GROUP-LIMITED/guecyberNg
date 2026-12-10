@@ -125,7 +125,7 @@ function ContactForm() {
 
         try {
             const payload = {
-                subject: "New enquiry from guecyber.ng",
+                subject: "New enquiry from cyber.guegroup.com",
                 from_name: form.name,
                 name: form.name,
                 email: form.email,
@@ -239,11 +239,9 @@ function ContactForm() {
                     Service Needed
                     <select name="service" value={form.service} onChange={onChange} required>
                         <option value="">Choose one</option>
-                        <option value="IT Support">IT Support</option>
+                        <option value="Cyber Cafe">Cyber Cafe Services</option>
                         <option value="Cybersecurity">Cybersecurity</option>
-                        <option value="Printing and Graphics">Printing and Graphics</option>
-                        <option value="CBT Center">CBT Center</option>
-                        <option value="Technology Training">Technology Training</option>
+                        <option value="Cybersecurity Training">Cybersecurity Training</option>
                     </select>
                     {errors.service ? <span className="field-error">{errors.service}</span> : null}
                 </label>

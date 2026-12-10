@@ -1,5 +1,5 @@
 import { Suspense, lazy, useEffect, useState } from "react";
-import { Route, Routes, useLocation } from "react-router-dom";
+import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import CookieConsent from "./components/CookieConsent";
 import NavBar from "./components/NavBar";
 import ScrollRevealInit from "./components/ScrollRevealInit";
@@ -8,8 +8,7 @@ import { trackPageView } from "./utils/analytics";
 
 const HomePage        = lazy(() => import("./pages/HomePage"));
 const ServicesPage    = lazy(() => import("./pages/ServicesPage"));
-const CbtPage         = lazy(() => import("./pages/CbtPage"));
-const TrainingPage    = lazy(() => import("./pages/TrainingPage"));
+const CybersecurityPage = lazy(() => import("./pages/CybersecurityPage"));
 const ContactPage     = lazy(() => import("./pages/ContactPage"));
 const ThankYouPage    = lazy(() => import("./pages/ThankYouPage"));
 const PrivacyPage     = lazy(() => import("./pages/PrivacyPage"));
@@ -53,9 +52,10 @@ function App() {
                 >
                     <Routes location={location}>
                         <Route path="/"             element={<HomePage />} />
-                        <Route path="/services"     element={<ServicesPage />} />
-                        <Route path="/cbt"          element={<CbtPage />} />
-                        <Route path="/training"     element={<TrainingPage />} />
+                        <Route path="/services"     element={<Navigate to="/cyber-cafe" replace />} />
+                        <Route path="/cyber-cafe"   element={<ServicesPage />} />
+                        <Route path="/cybersecurity" element={<CybersecurityPage />} />
+                        <Route path="/training"     element={<Navigate to="/cybersecurity" replace />} />
                         <Route path="/contact"      element={<ContactPage />} />
                         <Route path="/thank-you"    element={<ThankYouPage />} />
                         <Route path="/privacy"      element={<PrivacyPage />} />

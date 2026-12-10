@@ -3,9 +3,8 @@ import { Link, NavLink } from "react-router-dom";
 
 const navItems = [
     { to: "/", label: "Home", end: true },
-    { to: "/services", label: "Services" },
-    { to: "/cbt", label: "CBT Center" },
-    { to: "/training", label: "Training" },
+    { to: "/cyber-cafe", label: "Cyber Cafe" },
+    { to: "/cybersecurity", label: "Cybersecurity" },
 ];
 
 function NavBar() {
@@ -30,7 +29,7 @@ function NavBar() {
             {/* Logo */}
             <div className="site-nav-left">
                 <Link to="/" className="logo" aria-label="Gue Cyber home">
-                    <img src="/guecyber%20.png" alt="Gue Cyber logo" className="logo-mark" />
+                    <img src="/Logo.png" alt="Gue Cyber logo" className="logo-mark" />
                     <span className="logo-wordmark">GUE CYBER</span>
                 </Link>
             </div>

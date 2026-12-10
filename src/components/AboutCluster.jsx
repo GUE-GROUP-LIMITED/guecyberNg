@@ -41,8 +41,8 @@ const HEX_ITEMS = [
     {
         id: "bottom",
         Icon: Monitor,
-        label: "JAMB · WAEC · NECO",
-        sub: "CBT Support",
+        label: "Cyber Cafe",
+        sub: "Computer Services",
         color: "#a855f7",
         bg: "rgba(168,85,247,0.12)",
         pos: { bottom: "0%", left: "50%", transform: "translateX(-50%)" },

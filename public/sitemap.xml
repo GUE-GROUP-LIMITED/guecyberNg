@@ -1,42 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.guecyber.ng/</loc>
+    <loc>https://cyber.guegroup.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.guecyber.ng/services</loc>
+    <loc>https://cyber.guegroup.com/cyber-cafe</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.guecyber.ng/cbt</loc>
+    <loc>https://cyber.guegroup.com/cybersecurity</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cyber.guegroup.com/contact</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.guecyber.ng/training</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.guecyber.ng/contact</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.guecyber.ng/privacy</loc>
+    <loc>https://cyber.guegroup.com/privacy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.guecyber.ng/data-request</loc>
+    <loc>https://cyber.guegroup.com/data-request</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.guecyber.ng/terms</loc>
+    <loc>https://cyber.guegroup.com/terms</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -30,7 +30,7 @@ function makeValidBody(overrides = {}) {
         name: "Gabriel A",
         email: "gabriel@example.com",
         phone: "+2348000000000",
-        service: "IT Support",
+        service: "Cyber Cafe",
         message: "I need help with network setup and endpoint hardening.",
         consent: true,
         ...overrides
@@ -73,6 +73,16 @@ async function run() {
 
         {
             const req = createReq({ body: makeValidBody({ service: "Unknown" }) });
+            const res = createRes();
+            await handler(req, res);
+            assert.equal(res.statusCode, 400);
+        }
+
+        {
+            const req = createReq({
+                body: makeValidBody({ service: "CBT Center" }),
+                headers: { "x-forwarded-for": "192.0.2.45" }
+            });
             const res = createRes();
             await handler(req, res);
             assert.equal(res.statusCode, 400);

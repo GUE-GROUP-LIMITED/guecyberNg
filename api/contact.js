@@ -2,11 +2,9 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const RATE_WINDOW_MS = 60_000;
 const MAX_REQUESTS_PER_WINDOW = 5;
 const SERVICE_OPTIONS = new Set([
-    "IT Support",
+    "Cyber Cafe",
     "Cybersecurity",
-    "Printing and Graphics",
-    "CBT Center",
-    "Technology Training"
+    "Cybersecurity Training"
 ]);
 
 // Best-effort in-memory rate limiter for serverless instances.
@@ -82,7 +80,7 @@ export default async function handler(req, res) {
         phone: toTrimmedString(rawBody.phone, 40),
         service: toTrimmedString(rawBody.service, 80),
         message: toTrimmedString(rawBody.message, 2000),
-        subject: toTrimmedString(rawBody.subject, 160) || "New enquiry from guecyber.ng",
+        subject: toTrimmedString(rawBody.subject, 160) || "New enquiry from cyber.guegroup.com",
         from_name: toTrimmedString(rawBody.from_name, 120),
         consentTimestamp: toTrimmedString(rawBody.consentTimestamp, 80),
         consent: rawBody.consent === true,

@@ -51,7 +51,7 @@ function PrivacyPage() {
                 <h3>6. Contact for Privacy Requests</h3>
                 <p>
                     For data protection requests and enquiries, email
-                    info@guecyber.ng. We will respond within timelines required by
+                    cyber@guegroup.com. We will respond within timelines required by
                     applicable law.
                 </p>
                 <p>

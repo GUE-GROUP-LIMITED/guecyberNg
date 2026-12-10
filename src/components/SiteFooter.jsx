@@ -3,28 +3,23 @@ import { resetConsentChoice } from "../utils/consent";
 
 const footerNavs = [
     {
-        label: "Services",
+        label: "Cyber Cafe",
         items: [
-            { to: "/services", name: "Cybersecurity Training" },
-            { to: "/services", name: "Phishing Awareness" },
-            { to: "/services", name: "IT Support" },
-            { to: "/services", name: "Printing & Graphics" },
+            { to: "/cyber-cafe", name: "IT Support" },
+            { to: "/cyber-cafe", name: "Printing & Graphics" },
         ]
     },
     {
-        label: "Programmes",
+        label: "Cybersecurity",
         items: [
-            { to: "/training", name: "Training" },
-            { to: "/cbt", name: "CBT Center" },
-            { to: "/training", name: "Digital Skills" },
-            { to: "/training", name: "CBT Preparation" },
+            { to: "/cybersecurity", name: "Security Services" },
+            { to: "/cybersecurity", name: "Cybersecurity Training" },
         ]
     },
     {
         label: "Company",
         items: [
             { href: "https://www.guegroup.com", name: "Gue Group Limited" },
-            { href: "https://insights.guecyber.com", name: "GueInsight Platform" },
             { to: "/contact", name: "Contact Us" },
         ]
     },
@@ -59,10 +54,10 @@ function SiteFooter() {
             <div className="container">
                 <div className="footer-brand">
                     <Link to="/" className="footer-brand-link" aria-label="Gue Cyber home">
-                        <img src="/guecyber%20.png" alt="Gue Cyber logo" className="footer-brand-logo" />
+                        <img src="/Logo.png" alt="Gue Cyber logo" className="footer-brand-logo" />
                         <div className="footer-brand-text">
                             <strong>Gue Cyber Limited</strong>
-                            <span>Cybersecurity, IT Support and Digital Services</span>
+                            <span>Cyber Cafe & Cybersecurity Services</span>
                         </div>
                     </Link>
                 </div>
@@ -104,7 +99,7 @@ function SiteFooter() {
                         </p>
                         <p style={{ marginTop: "0.25rem", fontSize: "0.82rem", opacity: 0.7 }}>
                             Registered under the Companies and Allied Matters Act 2020 ·{" "}
-                            <a href="mailto:info@guecyber.ng">info@guecyber.ng</a>
+                            <a href="mailto:cyber@guegroup.com">cyber@guegroup.com</a>
                         </p>
                     </div>
                     <div className="footer-socials">

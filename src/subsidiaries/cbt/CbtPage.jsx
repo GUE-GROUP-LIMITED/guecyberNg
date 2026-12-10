@@ -9,10 +9,11 @@ import {
     CheckCircle2,
     RefreshCw,
 } from "lucide-react";
-import HeroSection from "../components/HeroSection";
-import InfoSection from "../components/InfoSection";
-import SplitSection from "../components/SplitSection";
-import Seo from "../components/Seo";
+import HeroSection from "../../components/HeroSection";
+import InfoSection from "../../components/InfoSection";
+import SplitSection from "../../components/SplitSection";
+import Seo from "../../components/Seo";
+import cbtIllustration from "./illus-cbt.jpg";
 
 const cbtFeatures = [
     { Icon: Monitor,       iconClass: "icon-blue",   title: "Reliable Systems",      desc: "Stable, maintained computers configured for CBT examinations — no freezing, no crashes on exam day." },
@@ -40,7 +41,7 @@ function CbtPage() {
                 actions={
                     <>
                         <Link className="btn btn-primary" to="/contact">Partner With Us</Link>
-                        <Link className="btn btn-ghost"   to="/services">View All Services</Link>
+                        <Link className="btn btn-ghost"   to="/cyber-cafe">View Cyber Cafe Services</Link>
                     </>
                 }
             />
@@ -125,7 +126,7 @@ function CbtPage() {
                     illustration={
                         <div className="split-visual">
                             <img
-                                src="/illus-cbt.jpg"
+                                src={cbtIllustration}
                                 alt="Student taking a CBT exam on a computer"
                                 loading="lazy"
                             />

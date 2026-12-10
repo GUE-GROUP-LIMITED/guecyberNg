@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { Check } from "lucide-react";
 import AboutCluster from "../components/AboutCluster";
 import HeroSection from "../components/HeroSection";
 import InfoSection from "../components/InfoSection";
@@ -43,20 +42,20 @@ function HomePage() {
     return (
         <>
             <Seo
-                title="Gue Cyber Limited | Cybersecurity Training & IT Services — Nigeria"
-                description="Gue Cyber Limited provides cybersecurity awareness training, phishing awareness, IT support, CBT services, and digital skills training in Benue State, Nigeria. Subsidiary of Gue Group Limited."
+                title="Gue Cyber Limited | Cyber Cafe & Cybersecurity Services — Nigeria"
+                description="Gue Cyber Limited provides Cyber Cafe services and cybersecurity protection and training in Benue State, Nigeria. Subsidiary of Gue Group Limited."
             />
 
             {/* HERO — peach gradient with blob & wave clip-path bottom */}
             <HeroSection
                 eyebrow="Gue Cyber Limited · RC 8341363"
-                title="Cybersecurity Training"
-                titleAccent="& IT Services in Nigeria"
-                subtitle="We help organisations, schools, and individuals in Benue State stay secure, get technically supported, and build digital skills — since 2010."
+                title="Cyber Cafe"
+                titleAccent="& Cybersecurity"
+                subtitle="Visit our Wannune Cyber Cafe for computer and internet access, printing, and technology support. We also help organisations and individuals improve their cybersecurity."
                 actions={
                     <>
                         <Link className="btn btn-primary" to="/contact">Get in Touch</Link>
-                        <Link className="btn btn-ghost" to="/services">Our Services</Link>
+                        <Link className="btn btn-ghost" to="/cyber-cafe">Cyber Cafe Services</Link>
                     </>
                 }
             />
@@ -81,8 +80,8 @@ function HomePage() {
                             className="section-heading reveal reveal-delay-1"
                             style={{ textAlign: "center", maxWidth: "800px", margin: "0 auto 0.8rem" }}
                         >
-                            We Believe in the Power of a{" "}
-                            <span className="section-heading-accent">Creative Approach</span>
+                            Your Local Cyber Cafe{" "}
+                            <span className="section-heading-accent">& Cybersecurity Partner</span>
                         </h2>
 
                         {/* Subtitle */}
@@ -90,7 +89,7 @@ function HomePage() {
                             className="section-sub reveal reveal-delay-2"
                             style={{ textAlign: "center", margin: "0 auto 0" }}
                         >
-                            We are narrative designers and brand creators. Quality design is about building meaningful relationships.
+                            Everyday technology services for the community, backed by practical cybersecurity expertise.
                         </p>
 
                         {/* Hex cluster — the visual centrepiece */}
@@ -133,48 +132,20 @@ function HomePage() {
                 <InfoSection
                     id="services"
                     eyebrow="01 — Our Services"
-                    title="Creative Services with"
-                    accent="Measurable Impact"
+                    title="Cyber Cafe"
+                    accent="& Cybersecurity"
                     alt
                 >
                     <p className="reveal">
-                        From cybersecurity training to CBT infrastructure and IT support — practical technology services built for Benue State organisations.
+                        We bring together accessible Cyber Cafe services and trusted cybersecurity support, including practical security training.
                     </p>
-                    <ServiceGrid services={services} />
+                    <h3 className="reveal" style={{ marginTop: "1.5rem" }}>Cyber Cafe</h3>
+                    <ServiceGrid services={services.filter((service) => service.category === "cyber-cafe")} />
+                    <h3 className="reveal" style={{ marginTop: "2rem" }}>Cybersecurity & Training</h3>
+                    <ServiceGrid services={services.filter((service) => service.category === "cybersecurity")} />
                     <div className="section-actions reveal">
-                        <Link className="btn btn-dark" to="/services">See All Services</Link>
-                    </div>
-                </InfoSection>
-
-                {/* ── CBT HIGHLIGHT ── */}
-                <InfoSection
-                    id="cbt"
-                    eyebrow="03 — CBT Center"
-                    title="CBT Center —"
-                    accent="Coming to Wannune"
-                >
-                    <div className="reveal">
-                        <p>
-                            We are building a dedicated Computer-Based Testing center in Wannune, Benue State.
-                            Land has been acquired and architectural drawings are complete.
-                        </p>
-                        <p>
-                            The center will provide reliable, supervised CBT infrastructure for JAMB, WAEC, and NECO candidates — reducing the need to travel long distances for examinations.
-                        </p>
-                        <div className="cbt-badges">
-                            <span className="badge">JAMB</span>
-                            <span className="badge">WAEC</span>
-                            <span className="badge">NECO</span>
-                            <span className="badge badge-status" style={{ display: "inline-flex", alignItems: "center", gap: "0.3rem" }}>
-                                <Check size={11} strokeWidth={3} />Land Acquired
-                            </span>
-                            <span className="badge badge-status" style={{ display: "inline-flex", alignItems: "center", gap: "0.3rem" }}>
-                                <Check size={11} strokeWidth={3} />Drawings Complete
-                            </span>
-                        </div>
-                        <div className="section-actions">
-                            <Link className="btn-text" to="/cbt">Learn More About CBT →</Link>
-                        </div>
+                        <Link className="btn btn-dark" to="/cyber-cafe">Cyber Cafe Services</Link>
+                        <Link className="btn-text" to="/cybersecurity">Cybersecurity Services →</Link>
                     </div>
                 </InfoSection>
 
@@ -183,7 +154,7 @@ function HomePage() {
                 <div className="process-clip-wrap">
                     <InfoSection
                         id="history"
-                        eyebrow="04 — Our History"
+                        eyebrow="03 — Our History"
                         title="A Clear Path to"
                         accent="Our Journey"
                         alt

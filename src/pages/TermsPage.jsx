@@ -41,7 +41,7 @@ function TermsPage() {
                 <h3>5. Contact</h3>
                 <p>
                     Continued use of this website indicates acceptance of these terms. For
-                    questions, contact info@guecyber.ng.
+                    questions, contact cyber@guegroup.com.
                 </p>
             </InfoSection>
         </main>

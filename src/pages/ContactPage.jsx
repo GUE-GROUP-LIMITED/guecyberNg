@@ -9,7 +9,7 @@ function ContactPage() {
         <>
             <Seo
                 title="Contact | Gue Cyber Limited"
-                description="Contact Gue Cyber Limited in Wannune, Benue State for IT support, cybersecurity services, and technology training."
+                description="Contact Gue Cyber Limited in Wannune, Benue State for Cyber Cafe services, cybersecurity support, and training."
                 image="/social-preview.svg"
             />
 
@@ -17,12 +17,12 @@ function ContactPage() {
             <HeroSection
                 eyebrow="Contact"
                 title="Let's Talk About Your"
-                titleAccent="IT & Cybersecurity Needs"
-                subtitle="Share your goals and challenges. Our team will respond with practical next steps for support, training, or project delivery."
+                titleAccent="Cyber Cafe & Cybersecurity Needs"
+                subtitle="Tell us whether you need Cyber Cafe services or cybersecurity support and training. Our team will respond with practical next steps."
                 actions={
                     <>
                         <a className="btn btn-primary" href="#contact-form">Send Message</a>
-                        <Link className="btn btn-ghost" to="/services">View Services</Link>
+                        <Link className="btn btn-ghost" to="/cyber-cafe">Cyber Cafe Services</Link>
                     </>
                 }
             />
@@ -40,10 +40,10 @@ function ContactPage() {
                         </p>
                         <ContactForm />
                         <p style={{ marginTop: "1rem", color: "var(--ink-muted)", fontSize: "0.875rem" }}>
-                            Email: <a href="mailto:info@guecyber.ng" style={{ color: "var(--coral)", fontWeight: 700 }}>info@guecyber.ng</a>
+                            Email: <a href="mailto:cyber@guegroup.com" style={{ color: "var(--coral)", fontWeight: 700 }}>cyber@guegroup.com</a>
                         </p>
                         <p style={{ color: "var(--ink-muted)", fontSize: "0.875rem" }}>
-                            Website: <a href="https://www.guecyber.ng" target="_blank" rel="noopener noreferrer" style={{ color: "var(--coral)", fontWeight: 700 }}>www.guecyber.ng</a>
+                            Website: <a href="https://cyber.guegroup.com" target="_blank" rel="noopener noreferrer" style={{ color: "var(--coral)", fontWeight: 700 }}>cyber.guegroup.com</a>
                         </p>
                         <p style={{ color: "var(--ink-muted)", fontSize: "0.875rem" }}>
                             Location: Wannune, Benue State, Nigeria

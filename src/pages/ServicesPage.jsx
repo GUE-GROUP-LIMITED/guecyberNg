@@ -1,6 +1,4 @@
 import {
-    ShieldCheck,
-    ShieldAlert,
     Monitor,
     Wrench,
     Globe,
@@ -10,30 +8,14 @@ import {
     FileText,
 } from "lucide-react";
 
-/* ── Cybersecurity services ── */
-const securityServices = [
-    {
-        Icon: ShieldCheck,
-        title: "Cybersecurity Awareness Training",
-        description:
-            "Structured training programmes that teach staff and individuals how to identify cyber threats, protect data, and follow safe digital practices. Delivered in-person in Benue State.",
-    },
-    {
-        Icon: ShieldAlert,
-        title: "Phishing Awareness & Simulation",
-        description:
-            "We simulate real phishing attacks against your organisation — then debrief staff on what to look for, how attacks work, and how to report suspicious activity.",
-    },
-    {
-        Icon: ShieldCheck,
-        title: "Antivirus & Malware Protection",
-        description:
-            "Deployment, configuration, and maintenance of antivirus and endpoint protection solutions for small businesses and organisations.",
-    },
-];
-
-/* ── IT Support services ── */
+/* ── Cyber Cafe services ── */
 const itServices = [
+    {
+        Icon: Monitor,
+        title: "Computer & Internet Access",
+        description:
+            "Convenient access to computers and the internet for browsing, email, online applications, and everyday digital tasks.",
+    },
     {
         Icon: Wrench,
         title: "IT Support & Maintenance",
@@ -77,10 +59,7 @@ const printingServices = [
 import { Link } from "react-router-dom";
 import HeroSection from "../components/HeroSection";
 import InfoSection from "../components/InfoSection";
-import SplitSection from "../components/SplitSection";
 import Seo from "../components/Seo";
-import ServiceGrid from "../components/ServiceGrid";
-import { services } from "../data/siteContent";
 
 const ICON_CLASSES = ["icon-purple", "icon-blue", "icon-orange", "icon-green", "icon-red", "icon-teal"];
 
@@ -113,88 +92,39 @@ function ServicesPage() {
     return (
         <>
             <Seo
-                title="Services | Gue Cyber Limited — Cybersecurity, IT Support & CBT"
-                description="Gue Cyber Limited services: cybersecurity awareness training, phishing simulation, IT support, printing, CBT examination infrastructure, and digital skills training in Benue State, Nigeria."
+                title="Cyber Cafe, Printing & Graphics | Gue Cyber Limited"
+                description="Visit Gue Cyber Limited for computer and internet access, IT support, printing, and graphics services in Benue State, Nigeria."
             />
 
             {/* HERO */}
             <HeroSection
-                eyebrow="Our Services"
-                title="Practical Technology Services"
-                titleAccent="for Benue State"
-                subtitle="Cybersecurity training, IT support, printing, CBT infrastructure, and digital skills — delivered to organisations, schools, and individuals across the region."
+                eyebrow="Cyber Cafe · Wannune, Benue State"
+                title="Cyber Cafe"
+                titleAccent="& Digital Services"
+                subtitle="Walk in for computer and internet access, technical support, printing, and graphics services in Wannune."
                 actions={
                     <>
                         <Link className="btn btn-primary" to="/contact">Talk to Us</Link>
-                        <Link className="btn btn-ghost" to="/training">Training Programmes</Link>
                     </>
                 }
             />
 
             <main>
-                {/* ALL SERVICES */}
                 <InfoSection
-                    eyebrow="01 — Our Services"
-                    title="Creative Services with"
-                    accent="Measurable Impact"
-                >
-                    <ServiceGrid services={services} />
-                </InfoSection>
-
-                {/* CYBERSECURITY — split with illustration */}
-                <SplitSection
-                    eyebrow="02 — Cybersecurity"
-                    title="Keeping Your Organisation"
-                    accent="Secure & Aware"
-                    alt
-                    sub="Our cybersecurity services focus on what most Nigerian organisations need most right now — awareness and preparedness. The biggest threats come through human error."
-                    flip
-                    illustration={
-                        <div className="split-visual">
-                            <img
-                                src="/illus-cyber.jpg"
-                                alt="Person at a computer with cybersecurity shield"
-                                loading="lazy"
-                            />
-                            <div className="split-visual-badge badge-tl">
-                                <span className="split-visual-badge-dot" />
-                                Phishing Simulation
-                            </div>
-                            <div className="split-visual-badge badge-br">
-                                <span className="split-visual-badge-dot" />
-                                Endpoint Protection
-                            </div>
-                        </div>
-                    }
-                >
-                    <SimpleCardGrid items={securityServices} />
-                </SplitSection>
-
-                {/* IT SUPPORT */}
-                <InfoSection
-                    eyebrow="03 — IT Support"
-                    title="Reliable IT Support"
-                    accent="Across Benue State"
-                    sub="From a single computer that won't start to a small office network that needs setting up — we provide reliable, responsive IT support across Benue State."
+                    eyebrow="01 — Cyber Cafe"
+                    title="Computer & Internet"
+                    accent="Services"
+                    sub="Visit our Wannune cafe for computer and internet access, technical support, printing, graphics, and everyday technology services."
                 >
                     <SimpleCardGrid items={itServices} />
-                </InfoSection>
-
-                {/* PRINTING */}
-                <InfoSection
-                    eyebrow="04 — Printing & Graphics"
-                    title="Professional Print &"
-                    accent="Visual Media"
-                    alt
-                    sub="Professional printing and graphics services for businesses, schools, events, and individuals. We handle everything from business cards and banners to large format prints."
-                >
+                    <h3 className="reveal" style={{ marginTop: "2rem" }}>Printing & Graphics</h3>
                     <SimpleCardGrid items={printingServices} />
                 </InfoSection>
 
-                {/* CTA */}
                 <InfoSection
-                    eyebrow="05 — Get Started"
-                    title="Need a Service?"
+                    eyebrow="02 — Get Started"
+                    title="Need Cyber Cafe"
+                    accent="Services?"
                     center
                 >
                     <p className="section-sub reveal" style={{ marginInline: "auto" }}>
@@ -203,7 +133,6 @@ function ServicesPage() {
                     </p>
                     <div className="section-actions reveal" style={{ justifyContent: "center" }}>
                         <Link className="btn btn-dark" to="/contact">Contact Us</Link>
-                        <Link className="btn-text" to="/training">View Training Programmes →</Link>
                     </div>
                 </InfoSection>
             </main>

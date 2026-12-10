@@ -1,22 +1,18 @@
 import {
     ShieldCheck,
     Monitor,
-    Laptop,
-    GraduationCap,
 } from "lucide-react";
 
 const PILLS = [
-    { label: "Cybersecurity Training", bg: "#e9d5ff", Icon: ShieldCheck },
-    { label: "IT Support",             bg: "#bfdbfe", Icon: Monitor },
-    { label: "CBT Services",           bg: "#a7f3d0", Icon: Laptop },
-    { label: "Digital Skills",         bg: "#fed7aa", Icon: GraduationCap },
+    { label: "Cybersecurity Services", bg: "#e9d5ff", Icon: ShieldCheck },
+    { label: "Cyber Cafe",             bg: "#bfdbfe", Icon: Monitor },
 ];
 
 function HeroSection({ eyebrow, title, subtitle, actions, titleAccent }) {
     const resolvedEyebrow  = eyebrow     ?? "Gue Cyber Limited · RC 8341363";
-    const resolvedTitle    = title       ?? "Cybersecurity Training";
-    const resolvedAccent   = titleAccent ?? "& IT Services";
-    const resolvedSubtitle = subtitle    ?? "Practical technology services for Benue State — IT support, cybersecurity, CBT infrastructure, and digital skills training.";
+    const resolvedTitle    = title       ?? "Cyber Cafe";
+    const resolvedAccent   = titleAccent ?? "& Cybersecurity";
+    const resolvedSubtitle = subtitle    ?? "Walk-in computer and internet access, printing, and everyday technology support alongside cybersecurity services.";
 
     const handleScrollDown = () => {
         const main = document.querySelector("main");
