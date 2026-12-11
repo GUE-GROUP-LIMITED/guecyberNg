@@ -30,12 +30,6 @@ const cybersecurityServices = [
         description:
             "Multi-week sessions for students and community members covering computer basics, safer browsing, account security, email, privacy, and productivity tools.",
     },
-    {
-        Icon: ShieldCheck,
-        title: "Graphics Design Training",
-        description:
-            "Hands-on multi-week training in design principles, typography, digital and print design, and professional design tools.",
-    },
 ];
 
 function CybersecurityPage() {

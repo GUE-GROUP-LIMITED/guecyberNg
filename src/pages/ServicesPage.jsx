@@ -49,6 +49,12 @@ const printingServices = [
             "Logos, flyers, branding materials, and marketing collateral designed for print and digital.",
     },
     {
+        Icon: Palette,
+        title: "Graphics Design Training",
+        description:
+            "Hands-on multi-week training in design principles, typography, digital and print design, and professional design tools.",
+    },
+    {
         Icon: FileText,
         title: "Document Printing",
         description:

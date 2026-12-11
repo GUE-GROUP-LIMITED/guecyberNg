@@ -60,7 +60,7 @@ function NavBar() {
             <div className="site-nav-left">
                 <Link to="/" className="logo" aria-label="Gue Cyber home" onClick={() => setMenuOpen(false)}>
                     <img src="/Logo.png" alt="Gue Cyber logo" className="logo-mark" />
-                    <span className="logo-wordmark">GUE <em>Cyber</em></span>
+                    <span className="logo-wordmark">GUE <em>CYBER</em></span>
                 </Link>
             </div>
 
