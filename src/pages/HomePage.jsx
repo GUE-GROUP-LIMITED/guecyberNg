@@ -46,7 +46,7 @@ function HomePage() {
                 description="Gue Cyber Limited provides Cyber Cafe services and cybersecurity protection and training in Benue State, Nigeria. Subsidiary of Gue Group Limited."
             />
 
-            {/* HERO — peach gradient with blob & wave clip-path bottom */}
+            {/* HERO */}
             <HeroSection
                 eyebrow="Gue Cyber Limited · RC 8341363"
                 title="Cyber Cafe"

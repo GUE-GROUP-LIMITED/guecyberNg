@@ -4,8 +4,8 @@ import {
 } from "lucide-react";
 
 const PILLS = [
-    { label: "Cybersecurity Services", bg: "#e9d5ff", Icon: ShieldCheck },
-    { label: "Cyber Cafe",             bg: "#bfdbfe", Icon: Monitor },
+    { label: "Cybersecurity Services", bg: "#f7e1e1", Icon: ShieldCheck },
+    { label: "Cyber Cafe",             bg: "#e0e8f4", Icon: Monitor },
 ];
 
 function HeroSection({ eyebrow, title, subtitle, actions, titleAccent }) {
@@ -32,13 +32,7 @@ function HeroSection({ eyebrow, title, subtitle, actions, titleAccent }) {
                     <span className="hero-title-accent">{resolvedAccent}</span>
                 </h1>
                 {resolvedSubtitle && (
-                    <p style={{
-                        color: "rgba(26,26,46,0.72)",
-                        maxWidth: "52ch",
-                        margin: "0 auto 1.6rem",
-                        fontSize: "1.05rem",
-                        lineHeight: 1.7,
-                    }}>
+                    <p className="hero-description">
                         {resolvedSubtitle}
                     </p>
                 )}

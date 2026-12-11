@@ -16,8 +16,8 @@ const HEX_ITEMS = [
         Icon: Clock,
         label: "15+ Years",
         sub: "In the Field",
-        color: "#E8614D",
-        bg: "rgba(232,97,77,0.12)",
+        color: "#CC2020",
+        bg: "rgba(204,32,32,0.1)",
         pos: { top: "0%", left: "50%", transform: "translateX(-50%)" },
     },
     {
@@ -25,8 +25,8 @@ const HEX_ITEMS = [
         Icon: TrendingUp,
         label: "RC 8341363",
         sub: "CAC Registered",
-        color: "#3b82f6",
-        bg: "rgba(59,130,246,0.12)",
+        color: "#102C5E",
+        bg: "rgba(16,44,94,0.1)",
         pos: { top: "50%", left: "8%", transform: "translateY(-50%)" },
     },
     {
@@ -34,8 +34,8 @@ const HEX_ITEMS = [
         Icon: Globe,
         label: "Benue State",
         sub: "Base of Ops",
-        color: "#10b981",
-        bg: "rgba(16,185,129,0.12)",
+        color: "#102C5E",
+        bg: "rgba(16,44,94,0.1)",
         pos: { top: "50%", right: "8%", transform: "translateY(-50%)" },
     },
     {
@@ -43,8 +43,8 @@ const HEX_ITEMS = [
         Icon: Monitor,
         label: "Cyber Cafe",
         sub: "Computer Services",
-        color: "#a855f7",
-        bg: "rgba(168,85,247,0.12)",
+        color: "#CC2020",
+        bg: "rgba(204,32,32,0.1)",
         pos: { bottom: "0%", left: "50%", transform: "translateX(-50%)" },
     },
 ];
@@ -59,13 +59,13 @@ function ConnectingLines() {
             preserveAspectRatio="xMidYMid meet"
         >
             {/* vertical top to center */}
-            <line x1="300" y1="118" x2="300" y2="210" stroke="rgba(232,97,77,0.25)" strokeWidth="1" strokeDasharray="5 5" />
+            <line x1="300" y1="118" x2="300" y2="210" stroke="rgba(204,32,32,0.25)" strokeWidth="1" strokeDasharray="5 5" />
             {/* vertical center to bottom */}
-            <line x1="300" y1="310" x2="300" y2="402" stroke="rgba(168,85,247,0.25)" strokeWidth="1" strokeDasharray="5 5" />
+            <line x1="300" y1="310" x2="300" y2="402" stroke="rgba(204,32,32,0.25)" strokeWidth="1" strokeDasharray="5 5" />
             {/* left to center */}
-            <line x1="152" y1="260" x2="226" y2="260" stroke="rgba(59,130,246,0.25)" strokeWidth="1" strokeDasharray="5 5" />
+            <line x1="152" y1="260" x2="226" y2="260" stroke="rgba(16,44,94,0.25)" strokeWidth="1" strokeDasharray="5 5" />
             {/* center to right */}
-            <line x1="374" y1="260" x2="448" y2="260" stroke="rgba(16,185,129,0.25)" strokeWidth="1" strokeDasharray="5 5" />
+            <line x1="374" y1="260" x2="448" y2="260" stroke="rgba(16,44,94,0.25)" strokeWidth="1" strokeDasharray="5 5" />
         </svg>
     );
 }
@@ -86,7 +86,7 @@ function HexBadge({ Icon, label, sub, color, bg, pos, isCenter }) {
             {/* hex clip wrapper */}
             <div
                 className="hex-inner"
-                style={{ background: isCenter ? "rgba(249,197,176,0.35)" : bg }}
+                style={{ background: isCenter ? "rgba(204,32,32,0.1)" : bg }}
             >
                 <div className="hex-icon" style={{ color }}>
                     <Icon size={isCenter ? 28 : 22} strokeWidth={1.6} />
@@ -117,7 +117,7 @@ function AboutCluster() {
                 label="Gue Cyber"
                 sub="Limited"
                 color="var(--coral)"
-                bg="rgba(249,197,176,0.4)"
+                bg="rgba(204,32,32,0.1)"
                 isCenter
                 pos={{ top: "50%", left: "50%", transform: "translate(-50%,-50%)" }}
             />
